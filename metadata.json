@@ -1,0 +1,10 @@
+{
+  "name": "Ubuntu Alt-Tab Switcher",
+  "description": "A predictable window switcher with persistent numbered slots, direct number activation, and drag-and-drop arrangement.",
+  "uuid": "ubuntu-alt-tab-switcher@hyudryu",
+  "settings-schema": "org.gnome.shell.extensions.ubuntu-alt-tab-switcher",
+  "shell-version": ["45", "46"],
+  "url": "https://github.com/Hyudryu/ubuntu-alt-tab-switcher",
+  "version": 1,
+  "version-name": "0.1.0"
+}

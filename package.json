@@ -1,0 +1,16 @@
+{
+  "name": "ubuntu-alt-tab-switcher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A predictable GNOME Shell Alt-Tab switcher with persistent numbered slots.",
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "npm test && node scripts/check-extension.js",
+    "pack": "bash scripts/pack.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

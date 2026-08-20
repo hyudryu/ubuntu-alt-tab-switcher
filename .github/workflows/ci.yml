@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test slot model and extension structure
+        run: npm run check
+      - name: Validate GSettings schema
+        run: glib-compile-schemas --strict --dry-run schemas
+      - name: Install GNOME extension tooling
+        run: sudo apt-get update && sudo apt-get install --yes gnome-shell
+      - name: Build extension bundle
+        run: npm run pack
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ubuntu-alt-tab-switcher
+          path: dist/*.zip
+          if-no-files-found: error
