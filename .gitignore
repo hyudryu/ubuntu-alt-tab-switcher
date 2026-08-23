@@ -1,3 +1,8 @@
-dist/
-schemas/gschemas.compiled
+ubuntu/dist/
+ubuntu/node_modules/
+ubuntu/schemas/gschemas.compiled
+windows/**/bin/
+windows/**/obj/
+windows/dist/
+.vs/
 *.zip
