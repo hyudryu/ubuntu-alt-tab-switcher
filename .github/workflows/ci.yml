@@ -14,8 +14,8 @@ jobs:
       run:
         working-directory: ubuntu
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Test slot model and extension structure
@@ -26,7 +26,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install --yes gnome-shell
       - name: Build extension bundle
         run: npm run pack
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ubuntu-alt-tab-switcher
           path: ubuntu/dist/*.zip
@@ -35,8 +35,8 @@ jobs:
   windows:
     runs-on: windows-2022
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: 8.0.x
       - name: Build Windows application
@@ -51,7 +51,7 @@ jobs:
           --self-contained true
           -p:PublishSingleFile=true
           --output windows/dist/win-x64
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: windows-alt-tab-switcher
           path: windows/dist/win-x64/*
