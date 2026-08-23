@@ -4,7 +4,7 @@
   "uuid": "ubuntu-alt-tab-switcher@hyudryu",
   "settings-schema": "org.gnome.shell.extensions.ubuntu-alt-tab-switcher",
   "shell-version": ["45", "46"],
-  "url": "https://github.com/Hyudryu/ubuntu-alt-tab-switcher",
+  "url": "https://github.com/Hyudryu/better-alt-tab-switcher",
   "version": 1,
   "version-name": "0.1.0"
 }
